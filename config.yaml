@@ -1,0 +1,24 @@
+schema_owner: string
+instant_client_dir: "oracle_client_path"
+
+databases:
+  DEV:
+    host: "string"
+    port: 1521
+    service: "string"
+    user: "user-id"
+    password: "password"
+
+  QA:
+    host: "string"
+    port: 1521
+    service: "string"
+    user: "user-id"
+    password: "password"
+
+  TEST:
+    host: "string"
+    port: 1521
+    service: "string"
+    user: "user-id"
+    password: "password"

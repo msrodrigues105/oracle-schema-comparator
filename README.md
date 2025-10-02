@@ -37,7 +37,7 @@ pip install oracledb pyyaml
 
 Create a config.yaml file to define your databases and schema owner. Example:
 ```bash
-schema_owner: S157
+schema_owner: (your schema)
 instant_client_dir: "C:/oracle/instantclient_21_19"
 
 databases:
